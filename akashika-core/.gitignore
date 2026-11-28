@@ -1,0 +1,23 @@
+# Runtime state and secrets stay outside source control.
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.key
+*.key.*
+*.pem
+*.p12
+.env
+.env.*
+!.env.example
+bridge.env
+secrets/
+data/
+backups/
+replicas/
+__pycache__/
+*.py[cod]
+venv/
+.venv/
